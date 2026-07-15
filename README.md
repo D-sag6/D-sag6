@@ -82,8 +82,4 @@
 <a href=""><img src="https://user-images.githubusercontent.com/88904952/234982627-019fd336-6248-453c-9b05-97c13fd1d207.png" height="50" width="50" /></a>
 </p>
 
-<!--contador-->
-<div align="center">
-[![](https://visitcount.itsvg.in/api?id=1010nishant&icon=3&color=6)](https://visitcount.itsvg.in)
-</div>
 
